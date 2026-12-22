@@ -1731,10 +1731,13 @@
     "title": "[FREE FLM] DJ HOW DO YOU DO X MELODI GANGSTER JJ KANE REMIX!!",
     "category": "FL MOBILE",
     "size": "65 MB",
-    "downloadUrl": "https://drive.google.com/file/d/1bY4Pxbvxe9xOuoV0BRP2UL_DvUaSIIku/view?usp=drive_link",
+    "downloadUrl": "https://drive.google.com/file/d/1bY4Pxbvxe9xOuoV0BRP2UL_DvUaSIIku/view?usp=drivesdk",
     "isLimited": false,
     "coverArt": "https://lh3.googleusercontent.com/d/1XWRVDPApfZSPqaBeUpUCAfVwf7D-dBs-",
-    "clicks": 2
+    "clicks": 2,
+    "audioUrl": "",
+    "isPlugin": false,
+    "isSample": false
   },
   {
     "id": "proj_1792827847755",
